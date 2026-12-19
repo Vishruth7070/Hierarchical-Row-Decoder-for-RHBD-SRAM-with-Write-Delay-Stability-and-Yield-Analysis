@@ -66,19 +66,20 @@ Evaluated the circuit across 45 PVT corners:
 
 ## Key Results
 
-|               Parameter               |                Result                 |
-|                                       |                                       |
-| Technology                            | SCL 180 nm                            |
-| Decoder Architecture                  | Hierarchical 7:128                    |
-| Supply Voltage Range                  | 1.2 V – 2.4 V                         |
-| PVT Corners                           | 45                                    |
-| Monte Carlo Samples                   | 200                                   |
-| Nominal Rise Propagation Delay (tpdr) | 151.547 ns                            |
-| Nominal Fall Propagation Delay (tpdf) | 151.834 ns                            |
-| Average Propagation Delay (tpd)       | 151.691 ns                            |
-| Wordline Activation Delay             |  644.3 ps                             |
-| Post-Decoder Layout Area              | 5615.44 µm²                           |
-| Monte Carlo Timing Yield              | 100%                                  |
+| Parameter | Result |
+|---|---:|
+| Technology | SCL 180 nm |
+| Decoder Architecture | Hierarchical 7:128 |
+| Supply Voltage Range | 1.2 V – 2.4 V |
+| PVT Corners | 45 |
+| Monte Carlo Samples | 200 |
+| Nominal Rise Propagation Delay (tpdr) | 151.547 ns |
+| Nominal Fall Propagation Delay (tpdf) | 151.834 ns |
+| Average Propagation Delay (tpd) | 151.691 ns |
+| Wordline Activation Delay | 644.3 ps |
+| Post-Decoder Layout Area | 5615.44 µm² |
+| Monte Carlo Timing Yield | 100% |
+
 
 ## Design and Implementation
 
