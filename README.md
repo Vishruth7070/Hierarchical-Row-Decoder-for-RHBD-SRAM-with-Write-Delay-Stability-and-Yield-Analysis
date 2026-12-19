@@ -27,15 +27,27 @@ The proposed decoder uses a two-level hierarchical decoding approach.
 - Processes the 3-bit address input A[2:0].
 - Generates 8 intermediate decode signals.
 
+  **Schematic Design**
+
+![3:8 Decoder Schematic](Images/Schematic/3x8_row_sche.png)
+
 **2. 4:16 Pre-Decoder**
 - Processes the 4-bit address input B[3:0].
 - Generates 16 intermediate decode signals.
+
+  **Schematic Design**
+
+![4:16 Decoder Schematic](Images/Schematic/4x16_row_sche.png)
 
 **3. Final Decoder**
 - Combines the pre-decoder outputs.
 - Selects the appropriate wordline from 128 possible outputs.
 
 This architecture reduces the maximum logic fan-in from 7 to 4, helping improve circuit performance.
+
+ **Schematic Design**
+
+![7:128 Decoder Schematic](Images/Schematic/row_all_128wl_sche.png)
 
 ## Tools and Technologies
 
@@ -52,7 +64,11 @@ The design was evaluated through the following analyses:
   1. Transient Analysis
 Verified the functional operation of the 7:128 decoder and wordline activation.
 
-  2. PVT Analysis
+**Transient Simulation**
+
+![Hierarchical Decoder Transient Simulation](Images/Results/Row_decoder_transient_Simulation.png)
+
+  3. PVT Analysis
 Evaluated the circuit across 45 PVT corners:
 
 - Process: TT, FF, SS, SF, FS
@@ -63,6 +79,10 @@ Evaluated the circuit across 45 PVT corners:
 - Number of samples: 200
 - Evaluated statistical variations in propagation delays.
 - Observed timing yield: 100% across the 200 simulated samples.
+
+**Monte Carlo Graph**
+
+![Monte Carlo Graph](Images/Results/Monte_carlo_graph.png)
 
 ## Key Results
 
@@ -85,9 +105,8 @@ Evaluated the circuit across 45 PVT corners:
 
 The project includes the design and layout implementation of:
 
-- Inverter (INV)
-- NAND2 standard cell
 - NAND3 standard cell
+- NAND4 cell
 - Write buffer
 - 3:8 Row Decoder
 - 4:16 Row Decoder
